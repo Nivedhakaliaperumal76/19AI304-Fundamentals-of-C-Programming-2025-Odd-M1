@@ -26,7 +26,27 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+```
+
+#include<stdio.h>
+
+int main()
+{
+    printf("Integer literal: %d, Size: %zu bytes\n", 10, sizeof(10));
+
+    printf("Float literal: %f, Size: %zu bytes\n", 3.14f, sizeof(3.14f));
+
+    printf("Character literal: %c, Size: %zu bytes\n", 'A', sizeof('A'));
+
+    printf("String literal: %s, Size: %zu bytes\n", "Hello C", sizeof("Hello C"));
+
+    return 0;
+}
+```
 # Output:
+
+<img width="1917" height="572" alt="image" src="https://github.com/user-attachments/assets/7d803482-d183-4fb2-9051-0bc34edfcf00" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +77,25 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
+
+#include<stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Value of PI = %f\n", PI);
+    printf("Value of DAYS = %d\n", DAYS);
+
+    return 0;
+}
+```
 # Output:
+
+<img width="1902" height="542" alt="image" src="https://github.com/user-attachments/assets/1fb120f1-ba2a-481e-a862-228d1b1ad93c" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
